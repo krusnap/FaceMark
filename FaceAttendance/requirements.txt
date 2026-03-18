@@ -1,0 +1,13 @@
+# Core dependencies for face recognition attendance system
+face_recognition
+opencv-python
+numpy
+pandas
+openpyxl
+dlib
+faiss-cpu
+playsound
+screeninfo
+
+# GUI (included with Python)
+# tkinter - included with standard Python installations 
